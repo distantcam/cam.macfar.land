@@ -6,7 +6,7 @@ module.exports = ({ env }) => ({
     cssnano:
       env === "production"
         ? {
-            preset: ["default", { discardComments: { removeAll: true } }],
+            options: { discardComments: { removeAll: true } },
           }
         : false,
   },
